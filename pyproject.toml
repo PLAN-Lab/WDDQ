@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wddq"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "av",
+    "causal-conv1d",
+    "einops",
+    "flash-linear-attention",
+    "huggingface_hub",
+    "lpips",
+    "numpy",
+    "opencv-python",
+    "Pillow",
+    "pydantic",
+    "requests",
+    "safetensors",
+    "torch",
+    "torchvision",
+    "tqdm",
+    "wandb[media]",
+]
+
+[tool.ruff]
+line-length = 100
+exclude = ["data", "__pycache__"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["wddq"]
+
+[tool.setuptools.packages.find]
+include = ["wddq*"]
+
+[tool.setuptools.package-data]
+"wddq.dataset" = ["assets/*"]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu129" }
+torchvision = { index = "pytorch-cu129" }
+
+[[tool.uv.index]]
+name = "pytorch-cu129"
+url = "https://download.pytorch.org/whl/cu129"
+explicit = true
