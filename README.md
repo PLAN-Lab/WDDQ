@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://plan-lab.github.io/projects/wddq/"><img src="https://img.shields.io/badge/Project-Page-blue" alt="Project page"></a>
-  <a href="#"><img src="https://img.shields.io/badge/arXiv-coming%20soon-b31b1b" alt="arXiv (coming soon)"></a>
+  <a href="https://arxiv.org/abs/2612.06312"><img src="https://img.shields.io/badge/arXiv-2612.06312-b31b1b" alt="arXiv"></a>
   <a href="https://huggingface.co/PLAN-Lab/WDDQ"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Weights-yellow" alt="Weights on Hugging Face"></a>
 </p>
 
@@ -151,6 +151,9 @@ wddq/
   title={Training Expressive Video Diffusion World Models from Scratch in Under 50 {GPU} Hours},
   author={Jerry Xiong and Ying Shen and Ismini Lourentzou},
   year={2026},
-  note={arXiv preprint}
+  eprint={2612.06312},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2612.06312}
 }
 ```
