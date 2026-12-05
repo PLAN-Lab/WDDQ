@@ -30,7 +30,8 @@ pip install -e .
 ```
 
 Requires a CUDA GPU. `causal-conv1d` builds a CUDA extension; if its install fails, install
-it separately with `pip install causal-conv1d --no-build-isolation`. Training logs to
+it separately with `pip install causal-conv1d --no-build-isolation`. Without it (for example
+no CUDA toolkit on the machine) a plain-PyTorch causal convolution is used instead. Training logs to
 Weights & Biases by default (log in with `wandb login`, set `WANDB_ENTITY` to choose an
 entity, or pass `use_wandb=false`).
 
