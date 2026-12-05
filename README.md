@@ -66,6 +66,10 @@ world_model = load_world_model()  # CausalDiffuser, with the autoencoder as .aut
 Pass a local directory (e.g. a `git clone` of the Hub repo) to either loader, or to
 `--weights`, to skip the download.
 
+### Fast inference and interactive play
+
+Thanks to [Karol (@Shandelier)](https://github.com/Shandelier) for his [WDDQ fork](https://github.com/Shandelier/WDDQ/tree/realtime-play#interactive-play), which lets you play locally in your browser at **~20 FPS on an NVIDIA A10**.
+
 ## Reproducing training
 
 Run all commands from the repository root. Training scripts take config overrides as
